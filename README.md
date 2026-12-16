@@ -2,7 +2,7 @@
 
 블록을 캐고 장비를 만들어 마지막 용에게 도전하는 게임입니다. AI 코딩 도구로 만들고 고친 블록 생존 예시입니다.
 
-- 바로 하기: https://vibe-game-gallery.yoon2566.workers.dev/game-14
+- 바로 하기: https://yoon2566.github.io/vibe-game-14-block-dragon/
 - 조작: WASD 이동 / 마우스 시선 / 좌클릭 채굴 / E 제작
 - 살펴볼 점: 채굴·제작·보스로 이어지는 성장
 
